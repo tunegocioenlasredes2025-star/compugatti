@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de productos | Compugatti Informática Morón</title>
+  <meta name="description" content="Explorá el catálogo de Compugatti Informática: notebooks, PCs, hardware, periféricos, audio, redes y accesorios. Filtrá, buscá y pedí tu presupuesto por WhatsApp.">
+  <meta name="keywords" content="catálogo informática morón, hardware morón, periféricos morón, notebooks morón, computación morón">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#142450">
+  <link rel="canonical" href="https://compugatti.com.ar/catalogo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Catálogo de productos | Compugatti Informática">
+  <meta property="og:description" content="Notebooks, PCs, hardware, periféricos, audio y redes. Pedí tu presupuesto por WhatsApp.">
+  <meta property="og:image" content="assets/img/brand/logo.jpg">
+  <meta property="og:url" content="https://compugatti.com.ar/catalogo.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/jpeg" href="assets/img/brand/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="catalogo">
+  <header class="header" id="header"></header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Catálogo de productos</h1>
+      <p>Tecnología original con asesoramiento real. Armá tu pedido y te pasamos precio y disponibilidad al instante por WhatsApp.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="catalog">
+        <aside class="filters" id="filters">
+          <h4>Categorías</h4>
+          <div id="filterCats"></div>
+        </aside>
+
+        <div class="catalog-main">
+          <div class="catalog-toolbar">
+            <button class="btn btn-outline mobile-filter-toggle" id="filterToggle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filtros
+            </button>
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+              <input type="search" id="searchInput" placeholder="Buscar producto, marca o categoría…" aria-label="Buscar">
+            </div>
+            <select class="select" id="sortSelect" aria-label="Ordenar">
+              <option value="featured">Destacados primero</option>
+              <option value="az">Nombre: A → Z</option>
+              <option value="za">Nombre: Z → A</option>
+              <option value="cat">Por categoría</option>
+            </select>
+          </div>
+
+          <h2 id="catTitle" class="section-title" style="font-size:1.5rem;margin-bottom:6px">Todos los productos</h2>
+          <p class="results-count" id="resultsCount"></p>
+
+          <div class="products-grid" id="catalogGrid"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+  <div id="chrome"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/catalogo.js"></script>
+</body>
+</html>

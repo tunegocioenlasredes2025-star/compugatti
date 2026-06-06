@@ -1,0 +1,105 @@
+============================================================
+  COMPUGATTI INFORMÁTICA — SITIO WEB
+  "Más de diez años acompañándote"
+============================================================
+
+CÓMO VER EL SITIO
+-----------------
+Opción simple: hacé doble clic en "index.html". Se abre en tu navegador.
+
+Si querés verlo como en un servidor real (recomendado para probar
+el catálogo y las fichas de producto), abrí la carpeta del sitio en
+una terminal y ejecutá:
+
+    python -m http.server 5588
+
+Luego entrá a:  http://localhost:5588
+
+(Necesitás Python instalado. Ya está instalado en esta PC.)
+
+
+QUÉ INCLUYE EL SITIO
+--------------------
+Páginas:
+  - index.html ................ Inicio
+  - catalogo.html ............. Catálogo con filtros, buscador y orden
+  - producto.html ............. Ficha de producto (1 sola plantilla para todos)
+  - servicio-tecnico.html ..... Servicio técnico
+  - nosotros.html ............. Historia, valores, misión y visión
+  - contacto.html ............. Formulario + mapa + datos
+
+Funciona:
+  - Carrito de PRESUPUESTO: el cliente arma su pedido y se genera
+    automáticamente un mensaje de WhatsApp pidiendo precio y stock.
+  - Buscador y filtros por categoría en el catálogo.
+  - 100% responsive (celular, tablet, notebook, monitor grande).
+  - SEO completo: títulos, descripciones, Open Graph, sitemap.xml,
+    robots.txt y datos estructurados (Google) para tienda, productos
+    y servicio técnico, optimizado para búsquedas en Morón / GBA oeste.
+  - Botón flotante de WhatsApp y animaciones al hacer scroll.
+
+
+CÓMO AGREGAR O EDITAR PRODUCTOS  (muy importante)
+-------------------------------------------------
+Todos los productos viven en UN solo archivo:
+
+    assets/js/products.js
+
+Para AGREGAR un producto, copiá un bloque existente y cambiá los datos:
+
+    {
+      id: "mi-producto-nuevo",            <- identificador único (sin espacios)
+      name: "Nombre del producto",
+      brand: "Marca",
+      category: "perifericos",            <- ver lista de categorías abajo
+      image: "assets/img/productos/mi-foto.jpg",
+      short: "Descripción corta (aparece en la tarjeta).",
+      description: "Descripción larga (aparece en la ficha).",
+      specs: [ ["Dato", "Valor"], ["Otro dato", "Otro valor"] ],
+      featured: true,                     <- true = aparece en destacados
+      tags: ["palabras", "para", "el", "buscador"]
+    },
+
+1) Poné la foto del producto en:  assets/img/productos/
+2) Apuntá "image" a esa foto.
+3) ¡Listo! El producto aparece solo en el catálogo, en su categoría,
+   en el buscador y con su propia ficha. No hay que tocar nada más.
+
+Categorías disponibles (campo "category"):
+    notebooks · pcs · hardware · perifericos · audio
+    redes · accesorios · limpieza · insumos · servicio
+
+El sistema está preparado para crecer a cientos o miles de productos
+sin necesidad de rediseñar nada.
+
+
+DATOS QUE PODÉS QUERER CAMBIAR
+------------------------------
+  - WhatsApp / teléfono / dirección / horarios / Instagram:
+        assets/js/ui.js  (variable COMPANY, arriba de todo)
+        y también en cada página dentro de los datos de contacto.
+  - Número de WhatsApp del carrito:
+        assets/js/cart.js  (constante WHATSAPP_NUMBER)
+  - Dominio para el SEO: cuando tengas el dominio real, reemplazá
+        "https://compugatti.com.ar" en los archivos .html, sitemap.xml
+        y robots.txt por tu dirección definitiva.
+
+
+NOTA SOBRE PRECIOS
+------------------
+El sitio NO muestra precios fijos: en tecnología cambian a diario.
+En su lugar, cada producto invita a "Consultá precio y stock" y arma
+el pedido para que el cliente lo envíe por WhatsApp. Así nunca queda
+un precio viejo publicado. Si más adelante querés mostrar precios,
+se puede agregar fácilmente al archivo products.js.
+
+
+SUBIR A INTERNET
+----------------
+Es un sitio estático: se puede publicar gratis en Netlify, Vercel,
+GitHub Pages o en cualquier hosting tradicional, simplemente subiendo
+el contenido de esta carpeta "web".
+
+------------------------------------------------------------
+Desarrollado por TNR — Tu Negocio En Las Redes
+============================================================
